@@ -19,8 +19,6 @@ Users can upload a lecture PDF (up to 15 pages) or directly paste their syllabus
 
 The application provides a simple and interactive interface developed using Streamlit, allowing students to generate and access study materials without requiring advanced technical knowledge.
 
----
-
 ## 2\. Problem Statement
 
 Students frequently face difficulties when preparing for examinations, particularly when dealing with large lecture notes, lengthy PDF documents, and extensive syllabus content.
@@ -683,3 +681,6 @@ The project can be further developed into a complete personalized learning platf
 ---
 
 *Developed as an educational project to demonstrate the practical application of Large Language Models in automated study material generation.*
+=======
+# study-guide-generator
+AI-powered Study Guide Generator using Python, Streamlit and Groq API
